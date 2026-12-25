@@ -29,8 +29,8 @@ class TestLuminaLogger:
         assert self.logger.name == "TestLogger"
         assert self.logger.log_dir == self.test_log_dir
         assert self.logger.logger is not None
-        assert self.logger.max_file_size == 5 * 1024 * 1024  # 5 MB
-        assert self.logger.max_total_size == 20 * 1024 * 1024  # 20 MB
+        assert self.logger.max_file_size == 1 * 1024 * 1024  # 1 MB
+        assert self.logger.max_total_size == 4 * 1024 * 1024  # 4 MB
 
     def test_log_dir_creation(self):
         """Test that log directory is created on initialization."""

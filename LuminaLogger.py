@@ -34,8 +34,8 @@ class LuminaLogger:
     """
 
     def __init__(self, name, log_dir='logs',
-                 max_file_size=5 * 1024 * 1024,
-                 max_total_size=20 * 1024 * 1024):
+                 max_file_size=1 * 1024 * 1024,
+                 max_total_size=4 * 1024 * 1024):
         """Initialize the logger.
 
         Args:
